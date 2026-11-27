@@ -1,0 +1,4 @@
+defaults:
+  - scene_filter: smoke
+
+data_split: trainval

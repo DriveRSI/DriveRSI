@@ -1,0 +1,4 @@
+defaults:
+  - scene_filter: simscale_pdm
+
+data_split: trainval
